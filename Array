@@ -1,0 +1,29 @@
+package arraysederhana;
+import java.util.Scanner;
+
+public class ArraySederhana {
+
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        int[] nilai = new int[5]; // array untuk 5 nilai ujian mahasiswa
+        int total = 0;
+
+        System.out.print("Masukkan nama mahasiswa: ");
+        String nama = input.nextLine(); // menyimpan input nama mahasiswa
+
+        System.out.println("Masukkan 5 nilai ujian mahasiswa:");
+
+        // a) Input manual
+        for (int i = 0; i < nilai.length; i++) {
+            System.out.print("Nilai ke-" + (i + 1) + ": ");
+            nilai[i] = input.nextInt();
+            total += nilai[i];
+        }
+
+        // c) Hitung rata-rata
+        double rataRata = (double) total / nilai.length;
+
+        // Output hasil
+        System.out.println("\nRata-rata nilai " + nama + " adalah " + rataRata);
+    }
+}
